@@ -33,7 +33,9 @@ Program to print the avaliable sensor in android mobile devices”.
 Developed by:HEMALATHA V
 Registeration Number :212225230099
 */
+```
 ## activity_main.xml:
+
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
