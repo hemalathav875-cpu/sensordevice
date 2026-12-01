@@ -154,8 +154,8 @@ public class MainActivity extends AppCompatActivity {
 ```
 
 ## OUTPUT
+<img width="321" height="657" alt="Screenshot 2026-12-01 081736" src="https://github.com/user-attachments/assets/97d9241b-07e6-4c42-9164-b348af05bb2f" />
 
-<img width="321" height="657" alt="image" src="https://github.com/user-attachments/assets/84b9113d-2dab-4817-b5ae-9b2e426ed5da" />
 
 
 
